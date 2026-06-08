@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gifted-lehmann-d9be86e284-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: gifted-lehmann-d9be86e284
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
